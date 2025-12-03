@@ -26,7 +26,6 @@ function isPrime(number) {
 
   return true;
 }
-
   export default function Counter({ initialCount }) {
   log('<Counter /> rendered', 1);
   const initialCountIsPrime = isPrime(initialCount);

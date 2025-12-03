@@ -1,7 +1,7 @@
 import { log } from '../../log.js';
 import {memo} from 'react'
 
-const IconeButton = memo( function IconButton({ children, icon, ...props }) {
+const IconButton = memo( function IconButton({ children, icon, ...props }) {
   log('<IconButton /> rendered', 2);
 
   const Icon = icon;
@@ -12,4 +12,4 @@ const IconeButton = memo( function IconButton({ children, icon, ...props }) {
     </button>
   );
 });
-export default IconeButton;
+export default IconButton;
